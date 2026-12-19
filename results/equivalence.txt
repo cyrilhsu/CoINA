@@ -1,0 +1,8 @@
+torch.float32: PASS
+  max output error  = 4.4703483582e-08
+  mean output error = 6.8851346846e-09
+  max gradient error= 4.7683715820e-07
+torch.float64: PASS
+  max output error  = 2.2204460493e-16
+  mean output error = 1.8113216554e-17
+  max gradient error= 6.6613381478e-16

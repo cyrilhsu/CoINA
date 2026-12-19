@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the original CoINA paper."
+title: "CoINA: Communication-Native Attention (PyTorch)"
+type: software
+authors:
+  - name: "CoINA contributors"
+version: 0.1.0
+license: MIT
+preferred-citation:
+  type: article
+  title: "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention"
+  authors:
+    - family-names: Hsu
+      given-names: Cyril Shih-Huan
+    - family-names: Papagianni
+      given-names: Chrysa
+  year: 2026
+  journal: arXiv
+  url: "https://arxiv.org/abs/2612.14070"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.14070"

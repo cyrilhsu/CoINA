@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coina-attention"
+version = "0.1.0"
+description = "Minimal PyTorch implementation of communication-native dot-product attention."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.6"]
+keywords = ["attention", "pytorch", "distributed-learning", "cross-attention"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["coina"]
